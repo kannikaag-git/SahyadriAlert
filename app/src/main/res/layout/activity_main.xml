@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <Button
+        android:id="@+id/btnReport"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📸 Report Issue"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📋 View Reports"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#673AB7"
+        android:textColor="#FFFFFF"/>
+    <Button
+        android:id="@+id/ecoBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Eco Tips" />
+
+</LinearLayout>

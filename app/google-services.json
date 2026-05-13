@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "607655709028",
+    "firebase_url": "https://sahyadrialert-default-rtdb.firebaseio.com",
+    "project_id": "sahyadrialert",
+    "storage_bucket": "sahyadrialert.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607655709028:android:8b09e6404a0d4790395271",
+        "android_client_info": {
+          "package_name": "com.example.sahyadrialert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIaExQaqojCP9B4mvQ8Xms1hQpknmE7_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

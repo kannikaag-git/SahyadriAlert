@@ -1,0 +1,21 @@
+<resources>
+
+    <string name="app_name">SahyadriAlert</string>
+
+    <string name="capture_photo">Capture Photo</string>
+
+    <string name="get_location">Get Location</string>
+
+    <string name="location_hint">Location will appear here</string>
+
+    <string name="location_not_set">Location not set</string>
+
+    <string name="submit_alert">Submit Alert</string>
+
+    <string name="view_reports_screen">View Reports Screen</string>
+
+    <string name="report_alert">Report Alert 🚨</string>
+
+    <string name="image_preview">Captured image preview</string>
+
+</resources>
